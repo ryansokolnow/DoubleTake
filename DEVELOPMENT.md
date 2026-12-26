@@ -1,0 +1,39 @@
+# DoubleTake development log
+
+## December 21, 2026  •  Initial audit
+
+- The standard Unreal Projects directory held the UE first-person template. A separate December 20 Codex workspace held a more recent C++ yacht draft. Reviewed both source trees, targets, plugins, input and renderer configuration. The previously generated HTML design sample is outside this Unreal project.
+- Preserved both trees under the sibling DoubleTake-Development/Backups directory, compared them recursively and checked the original against a SHA-256 manifest. Git history starts with the original game source and Content, then the Nadine draft.
+- UE 5.9.0 build 61469031, Xcode 26.2, Metal toolchain, Apple M3, 8 GB. The earlier draft log recorded a recursive UBA invocation error. Running the installed Mac Build.sh directly, without the recursive session option, compiled and linked the inherited editor target. No playability inferred from this.
+- Working plan retains the guest / crew routes, two-person bow objective, limited security stops, and eye-height camera. Replace the template level dependency, slot-based bot knowledge, hard-coded lane simulation and floating labels. Build one native game with a separate asset authoring module.
+
+## December 21, 2026  •  Native level and first visual check
+
+- Moved retired sample maps, their external assets and sample classes into the recoverable backup tree. Added the editor-only NadineAssets authoring commandlet, saved TheImposters.umap, four PlayerStarts, a persistent Nadine deck actor, shader parents, original texture maps and 26 sound waves. Set the startup map, GameMode and development cook paths explicitly.
+- Rebuilt the game runtime around server-owned seats and private inventories, with a shared character class, Enhanced Input, camera and session discovery. Removed a Clang unreachable-loop issue and a reflected-name collision. The VisualStudy1 editor build and level load succeeded. The lighting build used temporary action, HUD and audio placeholders. This was a camera and asset check only.
+- Native SocialTests1 passed the first five roster, dialogue, schedule and routing tests, including a physical test deck. A full gameplay round was still outstanding. Headless world initialization reported 44 interactive sites and 22 bodies including the four team seats.
+- MetalTour1 captured twelve 1280 × 720 Low images with the native Mac renderer. The first load compiled shaders. The arrival sign overlaps string lights and the bar sign intersects the canopy. Grounding and the resting hand pose need work. Captures preserved in the sibling QA/VisualStudy1 folder. Individual sample frame intervals near the 45 fps cap do not establish sustained performance.
+- ImportAudio1 saved 26 UE sound waves generated from original local synthesis. Playback and cooked availability still need checks.
+
+## December 21, 2026  •  Mission integration
+
+- Completed the server interaction dispatcher, party and substitute state machines, witness reports, invitation checks, questioning, transfer of unique objects, timed action cancellation, role-specific interfaces and original soundtrack playback. Removed the temporary lighting adapter.
+- Mission1 caught a geometry helper shadowing an ink color, an ambiguous cosine argument and an incomplete procedural mesh type. A header was also changed while the accelerator was reading it. Corrected includes and types and rebuilt with stable inputs. Mission2 identified the retired OmniRadius field. The updated near-field attenuation uses NonSpatializedRadiusStart and NonSpatializedRadiusEnd. Mission3 compiled and linked the full editor module. Source checkpoint fa71d37.
+- BotsFirst ran eight native server simulations. Seven imposter wins and one security win. BotsBase repeated 100 rounds starting at seed 27105, with 85 imposter wins and 15 security wins, median 48.85 simulated seconds. All completed via sign-in or stops. This identified an easy rush to the bow. Changed patrol destinations, suspect attention, questioning and time spent around the bow before signing. Added recently duplicated card numbers to the guard's observable evidence.
+- The first unity compilation after the checkpoint exposed cross-translation-unit shadowing of Names and Glow. Renamed the wave list and the local emission parameter. Added the in-world functional test suite and Metal gallery driver. They are compiled out of Shipping builds.
+
+
+## December 21, 2026  •  First playable integration and regressions
+
+- Mission5 compiled both unity and individual objects. Checks1 reported 166/167 checks, with dancing failing. The synthetic controller sent a horizontal ray while looking down at the turntables. The authority correctly rejected the inconsistent aim. Changed the test to send control rotation, matching gameplay, and added a check for starting the dance. Checks2 passed 168/168 with seed 22, including physical target acquisition at 44 sites, both access paths, cancellation, contention, exchanges, doors, the card game, photo targeting, identification, escorts, victory, loss and rematch.
+- BotsTuned1 used the same 100 seeded matches. Imposters won 58, security won 42. Median 82.65 seconds, mean 92.3. Seven rounds included a false stop. All 201 duration, scoring and coverage checks passed. These are fixed-step server simulations, not a human balance study.
+- Native1 ran all eight Unreal automation tests. Scenery.Access, Scenery.Meshes, Social.DeckPhysics, Social.JoinIn, Social.Manifest, Social.Memory, Social.Navigation and Social.Schedules passed.
+- Gallery1 crashed measuring the first menu label. UE 5.9 FCanvasSimpleTextItem reads a UFont cache type even when it receives composite Slate font info. Mission6 supplies the missing UFont and guards startup. Gallery2 completed all 15 Metal captures and shut down normally at 1280 × 720 Low. Review showed dark vertical seams in the menu shade, stiff fingers and an empty hand during NPC ID checks. Adjusted shade sampling and NPC card presentation. Further visual review pending.
+- FirstBrowse ran two actual UnrealEditor -game processes bound to loopback. UDP discovery on port 17779, travel to a listen server on 7793, seat changes, ready state, countdown, movement, a same-object claim, accepted exchange, manifest inspection, music and lights, time-expiry results, rematch and bot recovery passed 35 checks. FirstDirect passed 34 direct-connection checks using port 7795. One editor-only MCP server reported a port 8000 conflict while an additional editor process ran. The NetDriver bound the separate test port correctly. No second physical computer was involved.
+
+## December 25, 2026 • Private playtest packaging
+
+- The editor input regression suite caught consumed stick events. Moving the final input processing into PostProcessInput restored controller movement. Enhanced2 passed all 39 synthetic checks. The native game target built. Gallery3 captured the menu and gameplay on Metal. The sound import includes 26 waves.
+- After tuning, BotsTuned1 completed 100 fixed-step rounds starting at seed 27105 with 58 imposter wins and 42 guard wins. The median was 82.65 simulated seconds. This is automated coverage only.
+- The UE archive phase produced an incomplete Mac app. PackageMac.sh now checks the staged IoStore files, copies the full app and verifies the signature. PackChecks passed 206 checks and PackInput passed 39. The first rendered package failed in the precompilation of the Metal light grid compute shader, which expected six specialization constants. PackNoLight and PackLightOnly completed the 15-view tour with the standard light grid. The Mac configuration now selects this path.
+- The shared repository starts with the current playable tree. Earlier hashes in this log refer to local development history preserved in a separate branch and offline backup.
