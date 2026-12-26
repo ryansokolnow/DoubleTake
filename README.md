@@ -2,14 +2,18 @@
 
 A first-person 2v2 social deception game aboard Nadine, a fictional yacht on the French Riviera in 1996. Get two imposters past the party staff, or work security and catch them before they sign the book at the bow.
 
+**[Download the Mac game](https://github.com/ryansokolnow/DoubleTake/releases/latest/download/DoubleTake-Mac-Apple-Silicon.zip)** · [Release notes](https://github.com/ryansokolnow/DoubleTake/releases/latest) · [How to play](PLAYTEST.md)
+
 ![The actual Unreal Engine title screen at the guest list](Docs/Title.png)
 
 ## Play on a Mac
 
 1. Sign in with the GitHub account invited to this private repository. Accept the invitation first.
-2. Check [Releases](https://github.com/ryansokolnow/DoubleTake/releases) for the Apple Silicon playtest. Download the Mac app ZIP under **Assets** when available. The separate **Source code** ZIP contains the development project.
+2. Download [DoubleTake-Mac-Apple-Silicon.zip](https://github.com/ryansokolnow/DoubleTake/releases/latest/download/DoubleTake-Mac-Apple-Silicon.zip). Version 0.9.0 needs an M2 or newer chip with macOS 15 or later. The game includes its Unreal runtime.
 3. Unzip the app, move **DoubleTake** to Applications and open it. Choose **Play → Ready up** for solo play. Bots fill all empty seats.
 4. Look down at the open guest list and hold **E** to check in. Press **F1** for controls. See [the playtest guide](PLAYTEST.md) for both roles.
+
+The private app has a local signature and no Apple notarization. If macOS blocks a copy you trust, use [Apple’s instructions](https://support.apple.com/en-us/102445) for **Privacy & Security → Open Anyway**.
 
 ## Play with a friend
 

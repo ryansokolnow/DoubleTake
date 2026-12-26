@@ -2,12 +2,14 @@
 
 ## Starting your first game
 
-Sign in to GitHub with the invited account. Accept the invitation and open the [private releases page](https://github.com/ryansokolnow/DoubleTake/releases). The Mac playtest uses Apple Silicon. If you are working from a source download, see the build instructions below.
+Sign in to GitHub with the invited account. Accept the invitation and open the [private releases page](https://github.com/ryansokolnow/DoubleTake/releases). The 0.9.0 Mac playtest requires M2 or newer on macOS 15 or later for its Metal SM6 shaders. If you are working from a source download, see the build instructions below.
 
-1. Download **DoubleTake-Mac-Apple-Silicon.zip** from the release assets when available. Extract it in Finder. Move the entire **DoubleTake.app** into Applications and double-click it.
+1. Download [DoubleTake-Mac-Apple-Silicon.zip](https://github.com/ryansokolnow/DoubleTake/releases/latest/download/DoubleTake-Mac-Apple-Silicon.zip) from the release assets. Extract it in Finder. Move the entire **DoubleTake.app** into Applications and double-click it.
 2. Choose **Play**. In the lobby, select **Switch team** if you want to work security. Choose **Ready up**. A three-second countdown starts the round. You have four minutes.
 3. Aim the center of the screen at a nearby person or prop. Walk closer or look down until the prompt changes. Keep aiming and hold the indicated button for timed actions. Release or move away to cancel.
 4. Choose a rematch after the results to play with a new guest list. Use **F1** for a controls reminder.
+
+The app is ad hoc signed and has no Apple notarization. If macOS blocks a trusted download, try opening it once and follow [Apple’s instructions](https://support.apple.com/en-us/102445) in **System Settings → Privacy & Security → Open Anyway**. Verify the release checksum first if you are unsure. Do not lower system-wide security settings.
 
 ## Playing together
 
@@ -72,8 +74,8 @@ This compiles DoubleTakeEditor and starts the Unreal game window. Leave Terminal
 ## Testing and limitations
 
 - The Mac editor and game C++ targets compiled. Eight native automation checks passed. A 100-round simulated run produced 58 imposter wins and 42 security wins. Human balance is unmeasured.
-- The initial packaged build passed 206 headless checks and 39 simulated input checks. The first rendered launch exposed a Metal shader crash. The standard light-grid path completed the 15-view Metal tour. See [development notes](DEVELOPMENT.md) for build history.
-- Two separate Unreal game processes on one Mac passed 35 discovery checks and 34 direct connection checks. This included ready-up, movement, an item race, transfer, results, rematch and a disconnect. [Network test commands](Docs/Network.md) are included.
+- The initial packaged build passed 206 headless checks and 39 simulated input checks. The first rendered launch exposed a Metal shader crash. The release includes the standard light-grid fix. Its standalone app passed 206 interaction and asset checks, 39 synthetic input checks and a 15-view Metal tour. The extracted ZIP passed the same tour with a non-realtime audio mixer. See [development notes](DEVELOPMENT.md) for build history.
+- Two separate Unreal game processes on one Mac, repeated using the unzipped game, passed 35 discovery checks and 34 direct connection checks. This included ready-up, movement, an item race, transfer, results, rematch and a disconnect. [Network test commands](Docs/Network.md) are included.
 - Separate computers, real Bluetooth controllers, Windows, WAN play and long sessions remain unverified. There is no Steam integration, relay, voice chat or host migration. Characters and interiors use procedural art. Hand grips, crowd paths and scenery can clip.
 
 Next priorities are two-machine testing, physical controller testing, profiling longer rounds, and improving character animation and collision. For bug reports include the build version, role, location, last action and what the other player saw.
