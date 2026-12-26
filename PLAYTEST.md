@@ -2,9 +2,9 @@
 
 ## Starting your first game
 
-Sign in to GitHub with the invited account. Accept the invitation and open the [private releases page](https://github.com/ryansokolnow/DoubleTake/releases). The 0.9.0 Mac playtest requires M2 or newer on macOS 15 or later for its Metal SM6 shaders. If you are working from a source download, see the build instructions below.
+Already have the Mac game ZIP? Skip GitHub and open the file in Finder. For a GitHub download, sign in with the invited account, accept the invitation and open the [private releases page](https://github.com/ryansokolnow/DoubleTake/releases). A 404 usually means the active account lacks access. [Switch accounts](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/switching-between-accounts) if needed. The 0.9.0 Mac playtest requires M2 or newer on macOS 15 or later for its Metal SM6 shaders. If you are working from a source download, see the build instructions below.
 
-1. Download [DoubleTake-Mac-Apple-Silicon.zip](https://github.com/ryansokolnow/DoubleTake/releases/latest/download/DoubleTake-Mac-Apple-Silicon.zip) from the release assets. Extract it in Finder. Move the entire **DoubleTake.app** into Applications and double-click it.
+1. Get [DoubleTake-Mac-Apple-Silicon.zip](https://github.com/ryansokolnow/DoubleTake/releases/latest/download/DoubleTake-Mac-Apple-Silicon.zip) from the host or the release assets. Extract it in Finder. Move the entire **DoubleTake.app** into Applications and double-click it.
 2. Choose **Play**. In the lobby, select **Switch team** if you want to work security. Choose **Ready up**. A three-second countdown starts the round. You have four minutes.
 3. Aim the center of the screen at a nearby person or prop. Walk closer or look down until the prompt changes. Keep aiming and hold the indicated button for timed actions. Release or move away to cancel.
 4. Choose a rematch after the results to play with a new guest list. Use **F1** for a controls reminder.
@@ -25,11 +25,15 @@ Both partners must sign the private book at the bow. Start at the stern facing t
 - **Employee route** — Check in at the right desk. Use a tray to serve a guest or work the service bell near the dining area. Look for the wardrobe inside to change clothes.
 - **Finish** — Continue toward the front of the yacht through the salon and galley or along the side deck. Look at the private book and hold E for about 2.4 seconds. Both imposters need to sign. Stay near an escorted partner and use the rescue prompt to help them.
 
+![Walk up to the guest list, then look down at the book to check in.](Docs/GuestDesk.png)
+
 ## Security
 
 Request an invitation with E. Compare the name, serial number and sponsor against the manifest with M. Question with F, look for inconsistent answers and listen to staff reports. Some innocent guests behave oddly. The game does not label humans.
 
 After inspecting an ID, hold **B on the keyboard** or **left trigger + X / Square** on a controller within 30 seconds to begin an escort. Take the suspect to the waiting area at the stern. Two confirmed stops or a timeout win the round for security. Each mistaken stop suspends the guard for 12 seconds. Three mistaken stops give the imposters the win.
+
+![Request an invitation and compare its details with the guest manifest.](Docs/Invitation.png)
 
 ## Controls
 

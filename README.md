@@ -8,7 +8,7 @@ A first-person 2v2 social deception game aboard Nadine, a fictional yacht on the
 
 ## Play on a Mac
 
-1. Sign in with the GitHub account invited to this private repository. Accept the invitation first.
+1. If the host sent you the Mac game ZIP directly, go to step 3. For GitHub, accept your invitation and sign in with the invited account. Seeing a 404? [Check the active GitHub account](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/switching-between-accounts).
 2. Download [DoubleTake-Mac-Apple-Silicon.zip](https://github.com/ryansokolnow/DoubleTake/releases/latest/download/DoubleTake-Mac-Apple-Silicon.zip). Version 0.9.0 needs an M2 or newer chip with macOS 15 or later. The game includes its Unreal runtime.
 3. Unzip the app, move **DoubleTake** to Applications and open it. Choose **Play → Ready up** for solo play. Bots fill all empty seats.
 4. Look down at the open guest list and hold **E** to check in. Press **F1** for controls. See [the playtest guide](PLAYTEST.md) for both roles.
