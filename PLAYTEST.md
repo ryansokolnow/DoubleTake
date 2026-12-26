@@ -2,7 +2,7 @@
 
 ## Starting your first game
 
-Already have the Mac game ZIP? Skip GitHub and open the file in Finder. For a GitHub download, sign in with the invited account, accept the invitation and open the [private releases page](https://github.com/ryansokolnow/DoubleTake/releases). A 404 usually means the active account lacks access. [Switch accounts](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/switching-between-accounts) if needed. The 0.9.0 Mac playtest requires M2 or newer on macOS 15 or later for its Metal SM6 shaders. If you are working from a source download, see the build instructions below.
+The 0.9.0 Mac playtest requires M2 or newer on macOS 15 or later for its Metal SM6 shaders. If you are working from a source download, see the build instructions below.
 
 1. Get [DoubleTake-Mac-Apple-Silicon.zip](https://github.com/ryansokolnow/DoubleTake/releases/latest/download/DoubleTake-Mac-Apple-Silicon.zip) from the host or the release assets. Extract it in Finder. Move the entire **DoubleTake.app** into Applications and double-click it.
 2. Choose **Play**. In the lobby, select **Switch team** if you want to work security. Choose **Ready up**. A three-second countdown starts the round. You have four minutes.
